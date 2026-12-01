@@ -6,6 +6,7 @@ published with GitHub Pages at <https://ac4ma.github.io/slides/>.
 | Exercise | Slides |
 |---|---|
 | 2 — From a DICOM CT to Geant4 voxels | [exercise-2](https://ac4ma.github.io/slides/exercise-2/) |
+| 4 — CT voxels in Geant4 | [exercise-4](https://ac4ma.github.io/slides/exercise-4/) |
 
 ## Update the slides
 
